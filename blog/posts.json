@@ -310,20 +310,6 @@
    "modified": "2026-11-28T04:10:50.508Z"
   },
   {
-   "slug": "2026-11-29-watercrafts-inventory",
-   "title": "Watercrafts Inventory",
-   "author": "Lucas Timothy",
-   "summary": "Itemized listing of all the watercrafts in San Juan Coastline.",
-   "date": "2026-11-29",
-   "image": "",
-   "imageAlt": "",
-   "draft": true,
-   "tags": [
-    "coastline"
-   ],
-   "modified": "2026-11-28T23:39:08.493Z"
-  },
-  {
    "slug": "2026-11-29-temporary-boat-storage-area",
    "title": "Temporary Boat Storage Area",
    "author": "Lucas Timothy",
@@ -336,6 +322,20 @@
     "coastline"
    ],
    "modified": "2026-11-29T00:53:00.707Z"
+  },
+  {
+   "slug": "2026-11-29-watercrafts-inventory",
+   "title": "Watercrafts Inventory",
+   "author": "Lucas Timothy",
+   "summary": "Itemized listing of all the watercrafts in San Juan Coastline.",
+   "date": "2026-11-29",
+   "image": "",
+   "imageAlt": "",
+   "draft": true,
+   "tags": [
+    "coastline"
+   ],
+   "modified": "2026-11-29T01:28:10.700Z"
   }
  ]
 }
