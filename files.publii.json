@@ -2,12 +2,12 @@
     {
         "path": "404.html",
         "type": "file",
-        "md5": "7876b6761be4ae6a1f3be6a3277f268d"
+        "md5": "842df79315f1ee18f6f9078fe2816886"
     },
     {
         "path": "about-us.html",
         "type": "file",
-        "md5": "523fa0756aeb46790142951156a1b9ce"
+        "md5": "f007a4afcaf459706c1bf29f6cc85452"
     },
     {
         "path": "assets",
@@ -97,52 +97,52 @@
     {
         "path": "contact-us.html",
         "type": "file",
-        "md5": "9a0fca1d26c8307a25f64c56d0a0c63d"
+        "md5": "047bc26eea9e9805be8adb7b49bffd80"
     },
     {
         "path": "dinghy-sailing-101.html",
         "type": "file",
-        "md5": "f88fbfc335017156988e2350bbbe57a9"
+        "md5": "eebf672f28639a694b123a6ac0caa26c"
     },
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "aa90a17a0b1ca81a8709a6c2e33aca31"
+        "md5": "9d4c654f170b821f2a8a0a3f9c80b07a"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "9f3a09e0d94f8b0ac792e7db4e65ed58"
+        "md5": "a42651dd9d15f7e74b3f70e92bebe64e"
     },
     {
         "path": "frequently-asked-questions.html",
         "type": "file",
-        "md5": "7ce08d7596d21096470cb2e7e7992b56"
+        "md5": "af27618d2e15eb1c57f7cfd738ce34f9"
     },
     {
         "path": "games-and-apps.html",
         "type": "file",
-        "md5": "01239c0785b3705100424d3dc8bc3743"
+        "md5": "9f4b4e661dbc7caeb658711c402e3ee5"
     },
     {
         "path": "index.html",
         "type": "file",
-        "md5": "d98115c56ddb38cf80040fa7cd80afce"
+        "md5": "92bdafead6579a95ce0dcb29c530d36d"
     },
     {
         "path": "instructors.html",
         "type": "file",
-        "md5": "4a86317985b9585ebf764bacc6365bd2"
+        "md5": "a0f2fbb29f9088c2a84cefe15c4a88eb"
     },
     {
         "path": "interactive-visual-thesaurus.html",
         "type": "file",
-        "md5": "5916e8a416c30f140a9061bf4acee009"
+        "md5": "a0607d2f65e120049a12cc981794986b"
     },
     {
         "path": "login.html",
         "type": "file",
-        "md5": "c39a87d1a32fd936e59f3c408c7fd90d"
+        "md5": "06b232b38e200da6af718c6ee72caba1"
     },
     {
         "path": "media",
@@ -662,17 +662,17 @@
     {
         "path": "online-courses-2.html",
         "type": "file",
-        "md5": "9c2910c105fb49d138bbbcd3b8e07ef9"
+        "md5": "8037c70c3bc5fb6500cc13adc9310ad8"
     },
     {
         "path": "privacy.html",
         "type": "file",
-        "md5": "c56a286aea0f9697f0e0bb7a5d550898"
+        "md5": "4ecc49431f97911c8f703204ab136441"
     },
     {
         "path": "rentals.html",
         "type": "file",
-        "md5": "789f7fb6224e04fd10dec8c2851a739c"
+        "md5": "7028182ec36d5c7435c2bf64a9cc3ed2"
     },
     {
         "path": "robots.txt",
@@ -682,12 +682,12 @@
     {
         "path": "sailboats.html",
         "type": "file",
-        "md5": "14507ccda4cb255dda8a8274ca9f5606"
+        "md5": "cc0e24ef95d2fed297fc7d69b252b4b5"
     },
     {
         "path": "sailing-concepts-2.html",
         "type": "file",
-        "md5": "23c5420e4c6bd1bf619d8519317c3402"
+        "md5": "568841aa567156dbebcebddc86433911"
     },
     {
         "path": "sitemap.xml",
@@ -702,7 +702,7 @@
     {
         "path": "student-report.html",
         "type": "file",
-        "md5": "6df91e208671a087d3d9ab69e8141593"
+        "md5": "d3126199a447e7e7dd1ff4b371c35b6f"
     },
     {
         "path": "tags",
@@ -712,31 +712,31 @@
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "533c8c7520ef8148255e68fd20374b2f"
+        "md5": "fd326d06d23143a7e450b10be8510d73"
     },
     {
         "path": "teachers-upload.html",
         "type": "file",
-        "md5": "3833a3d4d5ed1d75536617f96f71c6fe"
+        "md5": "63f9b8d43556c8fc483cd9a1fb47b4e2"
     },
     {
         "path": "terms-and-conditions.html",
         "type": "file",
-        "md5": "268c75eae42bccdb5a5fb90aaaf81182"
+        "md5": "54bd8180ba3b1233309f1ba9e4b81767"
     },
     {
         "path": "thesaurus.html",
         "type": "file",
-        "md5": "813ac664a1f454f1a3e7fc80a756bcda"
+        "md5": "ccbe07e39b0f7258aaa12b62cf00b02d"
     },
     {
         "path": "tide-schedule.html",
         "type": "file",
-        "md5": "a4016dc0b197d6a07934596fb7d661bf"
+        "md5": "96a0be5cd381d6ece8270cd2245c2bd7"
     },
     {
         "path": "wind-prediction.html",
         "type": "file",
-        "md5": "7fcab872e56396f4d4f703df19cdff76"
+        "md5": "e39e301804336b4ce1656390a6a96e09"
     }
 ]

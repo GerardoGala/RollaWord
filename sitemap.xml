@@ -1,69 +1,123 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://www.rollaword.com/rollaword/index.html</loc>
-    <lastmod>2026-10-28</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://www.rollaword.com/rollanimal/index.html</loc>
-    <lastmod>2026-10-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-    <url>
-    <loc>https://www.rollaword.com/rollaplant/index.html</loc>
-    <lastmod>2026-10-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.rollaword.com/rollasail/index.html</loc>
-    <lastmod>2026-10-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-    <url>
-    <loc>https://www.rollaword.com/thesaurus/index.html</loc>
-    <lastmod>2026-10-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.rollaword.com/rollabible/index.html</loc>
-    <lastmod>2026-10-28</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.rollaword.com/frequently-asked-questions.html</loc>
-    <lastmod>2026-10-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.rollaword.com/about-us.html</loc>
-    <lastmod>2026-10-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://www.rollaword.com/privacy.html</loc>
-    <lastmod>2026-10-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>https://www.rollaword.com/terms-and-conditions.html</loc>
-    <lastmod>2026-10-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>https://www.rollaword.com/contact-us.html</loc>
-    <lastmod>2026-10-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
-  </url>
+<?xml-stylesheet type="text/xsl" href="https://rollaword.com/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url>
+<loc>https://rollaword.com/</loc>
+</url>
+<url>
+<loc>https://rollaword.com/about-us.html</loc>
+<lastmod>2026-11-13T17:22:20+08:00</lastmod>
+<image:image>
+<image:loc>https://rollaword.com/media/posts/3/sailors.jpg</image:loc>
+<image:title><![CDATA[Sailors]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://rollaword.com/contact-us.html</loc>
+<lastmod>2026-11-12T14:58:50+08:00</lastmod>
+</url>
+<url>
+<loc>https://rollaword.com/dinghy-sailing-101.html</loc>
+<lastmod>2026-10-22T10:55:21+08:00</lastmod>
+</url>
+<url>
+<loc>https://rollaword.com/frequently-asked-questions.html</loc>
+<lastmod>2026-11-13T17:06:10+08:00</lastmod>
+</url>
+<url>
+<loc>https://rollaword.com/games-and-apps.html</loc>
+<lastmod>2026-11-13T06:41:14+08:00</lastmod>
+</url>
+<url>
+<loc>https://rollaword.com/instructors.html</loc>
+<lastmod>2026-10-07T11:59:03+08:00</lastmod>
+<image:image>
+<image:loc>https://rollaword.com/media/posts/6/Instructor.jpg</image:loc>
+<image:title><![CDATA[Instructor]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://rollaword.com/media/posts/6/instructor2.jpg</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://rollaword.com/interactive-visual-thesaurus.html</loc>
+<lastmod>2026-10-09T03:34:43+08:00</lastmod>
+</url>
+<url>
+<loc>https://rollaword.com/login.html</loc>
+<lastmod>2026-10-13T06:33:22+08:00</lastmod>
+</url>
+<url>
+<loc>https://rollaword.com/online-courses-2.html</loc>
+<lastmod>2026-10-07T16:07:29+08:00</lastmod>
+</url>
+<url>
+<loc>https://rollaword.com/privacy.html</loc>
+<lastmod>2026-11-13T17:11:43+08:00</lastmod>
+</url>
+<url>
+<loc>https://rollaword.com/rentals.html</loc>
+<lastmod>2026-10-04T19:36:57+08:00</lastmod>
+<image:image>
+<image:loc>https://rollaword.com/media/posts/12/paddlingKombi.jpg</image:loc>
+<image:title><![CDATA[Kombi Paddling Canoe]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://rollaword.com/media/posts/12/XTR17.jpg</image:loc>
+<image:title><![CDATA[XTR17]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://rollaword.com/media/posts/12/starboardSUP.jpg</image:loc>
+<image:title><![CDATA[Starboard SUP]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://rollaword.com/media/posts/12/Tahe-Beach-185.webp</image:loc>
+<image:title><![CDATA[Tahe Beach 185]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://rollaword.com/sailboats.html</loc>
+<lastmod>2026-10-04T19:36:19+08:00</lastmod>
+<image:image>
+<image:loc>https://rollaword.com/media/posts/16/ILCA.jpg</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://rollaword.com/media/posts/16/openskiff.jpg</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://rollaword.com/media/posts/16/sailingKombi-2.jpg</image:loc>
+<image:title><![CDATA[Kombi Sailing Canoe]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://rollaword.com/sailing-concepts-2.html</loc>
+<lastmod>2026-09-30T06:06:55+08:00</lastmod>
+</url>
+<url>
+<loc>https://rollaword.com/student-report.html</loc>
+<lastmod>2026-10-13T09:47:45+08:00</lastmod>
+</url>
+<url>
+<loc>https://rollaword.com/teachers-upload.html</loc>
+<lastmod>2026-10-05T06:51:25+08:00</lastmod>
+</url>
+<url>
+<loc>https://rollaword.com/terms-and-conditions.html</loc>
+<lastmod>2026-11-12T11:08:48+08:00</lastmod>
+</url>
+<url>
+<loc>https://rollaword.com/thesaurus.html</loc>
+<lastmod>2026-10-09T03:55:33+08:00</lastmod>
+</url>
+<url>
+<loc>https://rollaword.com/tide-schedule.html</loc>
+<lastmod>2026-10-09T12:08:22+08:00</lastmod>
+</url>
+<url>
+<loc>https://rollaword.com/wind-prediction.html</loc>
+<lastmod>2026-10-11T05:31:22+08:00</lastmod>
+</url>
 </urlset>
