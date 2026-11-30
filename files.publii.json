@@ -2,12 +2,12 @@
     {
         "path": "404.html",
         "type": "file",
-        "md5": "283fddff4c2e60ba21eb7b2481c00361"
+        "md5": "f4ac724fdd652f24d5cb7c34bdb33bc9"
     },
     {
         "path": "about-us.html",
         "type": "file",
-        "md5": "5a31d1ef6227ee371b13c066d3a4c729"
+        "md5": "3b54ec84829b8dffd3fb91863f615901"
     },
     {
         "path": "assets",
@@ -32,7 +32,7 @@
     {
         "path": "/assets/css/style.css",
         "type": "file",
-        "md5": "f0bc385eae68b287317a5a3e7bc25db3"
+        "md5": "3e808f1d1cb4b6e8810a530043641ba1"
     },
     {
         "path": "assets/dynamic",
@@ -82,17 +82,17 @@
     {
         "path": "contact-us.html",
         "type": "file",
-        "md5": "7656eb65945ae9ab25ef3e0df33d1c57"
+        "md5": "d463beb6dcaa5aed9858dc6b6fc206e4"
     },
     {
         "path": "dinghy-sailing-101.html",
         "type": "file",
-        "md5": "7f4a5db431739406fb8fd392352d5f9f"
+        "md5": "2b194d6c1a3f4c978300e353a63b6ae8"
     },
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "a3246c4cb96130b56238e84624d7369b"
+        "md5": "360de072777c03e0a69159bf1b13a9cd"
     },
     {
         "path": "feed.xml",
@@ -102,32 +102,32 @@
     {
         "path": "frequently-asked-questions.html",
         "type": "file",
-        "md5": "15616256b341629026438a20e4c83e26"
+        "md5": "a54ad31cc26aa4fbcf8446ed98f0bb55"
     },
     {
         "path": "games-and-apps.html",
         "type": "file",
-        "md5": "98f8b46dac6cc6a3cbebae5221cc5d06"
+        "md5": "2a7372bd8ce679cfe1991d4e1e74c4f4"
     },
     {
         "path": "index.html",
         "type": "file",
-        "md5": "67f12ccc3ab8ce88f140f3aa6bbf1d6d"
+        "md5": "e3b0899d7405c3e394edb4c510e9f867"
     },
     {
         "path": "instructors.html",
         "type": "file",
-        "md5": "622ff5bf534e522e87997318143086df"
+        "md5": "b4026c48761bf969a3f35e55e1c47085"
     },
     {
         "path": "interactive-visual-thesaurus.html",
         "type": "file",
-        "md5": "10c1d56434f13c333ca8dcedd4195290"
+        "md5": "44c81633ff84a69da5a8c09250b243e5"
     },
     {
         "path": "login.html",
         "type": "file",
-        "md5": "6ea4b66d94a86280a604cbaa6d7f1749"
+        "md5": "ffe5ed8e64b3338be21e61f6ded83fb6"
     },
     {
         "path": "media",
@@ -600,19 +600,64 @@
         "md5": "fb883dd8fe7e3480aed79a8c87983a42"
     },
     {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/logo-mark.png",
+        "type": "file",
+        "md5": "d5a6de83a83b2543235929be3d54eeb1"
+    },
+    {
+        "path": "media/website/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/responsive/logo-mark-2xl.png",
+        "type": "file",
+        "md5": "f9ff58b30f778778f5ef7cc4c9fb67fc"
+    },
+    {
+        "path": "/media/website/responsive/logo-mark-lg.png",
+        "type": "file",
+        "md5": "f9ff58b30f778778f5ef7cc4c9fb67fc"
+    },
+    {
+        "path": "/media/website/responsive/logo-mark-md.png",
+        "type": "file",
+        "md5": "f9ff58b30f778778f5ef7cc4c9fb67fc"
+    },
+    {
+        "path": "/media/website/responsive/logo-mark-sm.png",
+        "type": "file",
+        "md5": "f9ff58b30f778778f5ef7cc4c9fb67fc"
+    },
+    {
+        "path": "/media/website/responsive/logo-mark-xl.png",
+        "type": "file",
+        "md5": "f9ff58b30f778778f5ef7cc4c9fb67fc"
+    },
+    {
+        "path": "/media/website/responsive/logo-mark-xs.png",
+        "type": "file",
+        "md5": "f9ff58b30f778778f5ef7cc4c9fb67fc"
+    },
+    {
         "path": "online-courses-2.html",
         "type": "file",
-        "md5": "81f72e848a9dc4a43ab8256ec32d1468"
+        "md5": "6b6e5a61facd1505718477c93776d3b5"
     },
     {
         "path": "privacy.html",
         "type": "file",
-        "md5": "5feaf226fd3f84872a08286a708e08c7"
+        "md5": "7c9f20dad162cbae8e68b3a51852245a"
     },
     {
         "path": "rentals.html",
         "type": "file",
-        "md5": "a254a485bbfb4954144a7b18a50b161a"
+        "md5": "0ef8b74bf5b4d78a541e1b25799bb62a"
     },
     {
         "path": "robots.txt",
@@ -622,12 +667,12 @@
     {
         "path": "sailboats.html",
         "type": "file",
-        "md5": "de0c434787716c67ded56b8b6c09e9a6"
+        "md5": "f1a7ba5a65109827be10ab33a5cac975"
     },
     {
         "path": "sailing-concepts-2.html",
         "type": "file",
-        "md5": "7746d9eb8b3d5c4c45f6607f2dbb20b3"
+        "md5": "083d5845e5d2220312a3042159df0df1"
     },
     {
         "path": "sitemap.xml",
@@ -642,7 +687,7 @@
     {
         "path": "student-report.html",
         "type": "file",
-        "md5": "52653f8e89de749d6bfbb46cd56675bc"
+        "md5": "decc7aeb39b5cc0b9d4c71c4742c6c05"
     },
     {
         "path": "tags",
@@ -652,31 +697,31 @@
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "87b27238a201759ccc45af831c8d113e"
+        "md5": "0675b35e17faeee8fbb26ce38e2f9db9"
     },
     {
         "path": "teachers-upload.html",
         "type": "file",
-        "md5": "c4f7c9a53f6bc5781c326c3df1849d88"
+        "md5": "579815195c32b4ec68e0ae4dacfd8f49"
     },
     {
         "path": "terms-and-conditions.html",
         "type": "file",
-        "md5": "c1bb9d2dd4053be77fec752a8a445183"
+        "md5": "2b5a8e2a1a338baefcfd69f88eb59597"
     },
     {
         "path": "thesaurus.html",
         "type": "file",
-        "md5": "848ba53530f5128b0be65ef78eeb8169"
+        "md5": "4c1bd49a452bd7c6f9cfc29d0c9da0d3"
     },
     {
         "path": "tide-schedule.html",
         "type": "file",
-        "md5": "afaa20514fb4d3f828bc0aad4ae2debd"
+        "md5": "aef76e76c1b58a4e508a10198ca3e900"
     },
     {
         "path": "wind-prediction.html",
         "type": "file",
-        "md5": "6dd63ad3abda144dcac631ee0f691c19"
+        "md5": "928a856bf68bd33009d8c02b9a5c2c75"
     }
 ]
