@@ -112,7 +112,7 @@
     {
         "path": "index.html",
         "type": "file",
-        "md5": "bd2a73e4c86a199403f4828ddc6e6bd0"
+        "md5": "67f12ccc3ab8ce88f140f3aa6bbf1d6d"
     },
     {
         "path": "instructors.html",
@@ -435,44 +435,44 @@
         "md5": false
     },
     {
-        "path": "/media/posts/2/fire-tree-and-coastline.jpg",
-        "type": "file",
-        "md5": "da3aa2f4e13e3ff233456d2bfa3b9daa"
-    },
-    {
         "path": "media/posts/2/responsive",
         "type": "directory",
         "md5": false
     },
     {
-        "path": "/media/posts/2/responsive/fire-tree-and-coastline-2xl.jpg",
+        "path": "/media/posts/2/responsive/Water-Toys-2xl.jpg",
         "type": "file",
-        "md5": "674a3b90a711058ec212298f24d917e4"
+        "md5": "b49afa70d37e7beddbcfae2e64c78a13"
     },
     {
-        "path": "/media/posts/2/responsive/fire-tree-and-coastline-lg.jpg",
+        "path": "/media/posts/2/responsive/Water-Toys-lg.jpg",
         "type": "file",
-        "md5": "3cbcf36d984361e50b575c3db8ed2e67"
+        "md5": "b49afa70d37e7beddbcfae2e64c78a13"
     },
     {
-        "path": "/media/posts/2/responsive/fire-tree-and-coastline-md.jpg",
+        "path": "/media/posts/2/responsive/Water-Toys-md.jpg",
         "type": "file",
-        "md5": "53a0c1c7d89e03aea8d188ed6e0a2af3"
+        "md5": "600d208978b00e50fb2c7a777ce05473"
     },
     {
-        "path": "/media/posts/2/responsive/fire-tree-and-coastline-sm.jpg",
+        "path": "/media/posts/2/responsive/Water-Toys-sm.jpg",
         "type": "file",
-        "md5": "96df4724c30542ee409dbdc648291c39"
+        "md5": "7992378c4cdf86c3be8fc91e8e4ec999"
     },
     {
-        "path": "/media/posts/2/responsive/fire-tree-and-coastline-xl.jpg",
+        "path": "/media/posts/2/responsive/Water-Toys-xl.jpg",
         "type": "file",
-        "md5": "4fa892d8f2888ea5b35e551403d5ef5b"
+        "md5": "b49afa70d37e7beddbcfae2e64c78a13"
     },
     {
-        "path": "/media/posts/2/responsive/fire-tree-and-coastline-xs.jpg",
+        "path": "/media/posts/2/responsive/Water-Toys-xs.jpg",
         "type": "file",
-        "md5": "cf3e3795ff7f3ee74967828ba4c5ebb7"
+        "md5": "b15e31a4ae6dd7d92e6e930359e06d8e"
+    },
+    {
+        "path": "/media/posts/2/Water-Toys.jpg",
+        "type": "file",
+        "md5": "5441e466cfc2103407128b1325c51b2b"
     },
     {
         "path": "media/posts/3",
