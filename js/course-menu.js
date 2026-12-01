@@ -10,15 +10,15 @@
 (function () {
   'use strict';
 
-  var SITE_NAME = 'San Juan Coastline';
+  var SITE_NAME = 'Virgin Beach Sailing Academy';
   var SITE_URL = 'https://rollaword.com/';
 
   var CSS =
-    '.rw-sitebar{box-sizing:border-box;width:100%;margin:0;padding:16px;background:#fff;' +
-    'border-bottom:1px solid #e3e8ee;text-align:left;}' +
-    '.rw-sitebar a{font-family:"Roboto Flex",Roboto,"Helvetica Neue",Arial,sans-serif;' +
-    'font-size:24px;font-weight:700;line-height:1.2;color:#0069c0;text-decoration:none;}' +
-    '.rw-sitebar a:hover,.rw-sitebar a:focus{text-decoration:none;}';
+    '.rw-sitebar{box-sizing:border-box;width:100%;margin:0;padding:16px 24px;background:#f6f1e6;' +
+    'border-bottom:1px solid #ddd2ba;text-align:left;}' +
+    '.rw-sitebar a{font-family:"Fraunces","Iowan Old Style","Palatino Linotype",serif;' +
+    'font-size:24px;font-weight:600;line-height:1.2;color:#14524c;text-decoration:none;}' +
+    '.rw-sitebar a:hover,.rw-sitebar a:focus{color:#1f7a72;text-decoration:none;}';
 
   function init() {
     if (document.querySelector('.rw-sitebar')) { return; } // never add twice
