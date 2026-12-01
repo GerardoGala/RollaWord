@@ -270,36 +270,6 @@
         "md5": "9673e501a7faf8d376d6e6774e745313"
     },
     {
-        "path": "/media/posts/12/responsive/XTR17-2xl.jpg",
-        "type": "file",
-        "md5": "3fd721f69726984755d43bc757eefb92"
-    },
-    {
-        "path": "/media/posts/12/responsive/XTR17-lg.jpg",
-        "type": "file",
-        "md5": "3fd721f69726984755d43bc757eefb92"
-    },
-    {
-        "path": "/media/posts/12/responsive/XTR17-md.jpg",
-        "type": "file",
-        "md5": "6570502ff2888a06b8ffb216f44ee169"
-    },
-    {
-        "path": "/media/posts/12/responsive/XTR17-sm.jpg",
-        "type": "file",
-        "md5": "08165ec5ba14659f1e7abd0e6f50080a"
-    },
-    {
-        "path": "/media/posts/12/responsive/XTR17-xl.jpg",
-        "type": "file",
-        "md5": "3fd721f69726984755d43bc757eefb92"
-    },
-    {
-        "path": "/media/posts/12/responsive/XTR17-xs.jpg",
-        "type": "file",
-        "md5": "dfce953c1233e5d10b3b53b60d833f6b"
-    },
-    {
         "path": "/media/posts/12/starboardSUP.jpg",
         "type": "file",
         "md5": "f4d4312b267c068634d68330157de8d3"
@@ -308,11 +278,6 @@
         "path": "/media/posts/12/Tahe-Beach-185.webp",
         "type": "file",
         "md5": "85ddaea556af68f7f645bc77851a6cd1"
-    },
-    {
-        "path": "/media/posts/12/XTR17.jpg",
-        "type": "file",
-        "md5": "3d84e6edd7d58a3daed0378904cdda49"
     },
     {
         "path": "media/posts/16",
@@ -657,7 +622,7 @@
     {
         "path": "rentals.html",
         "type": "file",
-        "md5": "9e8563452b2123b83e1df3a77c157836"
+        "md5": "d4c1d8e21fedccbaca4cf79cb8285e41"
     },
     {
         "path": "robots.txt",
@@ -677,7 +642,7 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "662a07f47fa34d573d08478ee41ab2a1"
+        "md5": "89f17333c367e4cb4a609f10e3b22302"
     },
     {
         "path": "sitemap.xsl",
