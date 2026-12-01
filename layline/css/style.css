@@ -1,192 +1,310 @@
 /* ==========================================================================
-   Layline - PUBLII COMPATIBILITY THEME OVERRIDE
+   Virgin Beach Resort Design Tokens
    ========================================================================== */
-
-/* 1. Global Reset & Base Setup */
-html, body {
-    margin: 0;
-    padding: 0;
-    background-color: transparent !important; /* Forces the iframe to inherit the main site's canvas color */
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
-    color: #333333; /* Update this hex to match your text color if using a dark theme */
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
+:root {
+  --sand: #f6f1e6;
+  --sand-deep: #eee5d3;
+  --surface: #fffdf8;
+  --ink: #23241f;
+  --ink-soft: #6b6559;
+  --line: #ddd2ba;
+  --lagoon: #1f7a72;
+  --lagoon-deep: #14524c;
+  --lagoon-tint: #e4f1ee;
+  --driftwood: #a89a7c;
+  --font-display: "Fraunces", "Iowan Old Style", "Palatino Linotype", serif;
+  --font-body: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
-/* 2. Page Typography Integration */
+/* ==========================================================================
+   1. Global Reset & Base Setup
+   ========================================================================== */
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--sand) !important;
+  font-family: var(--font-body);
+  color: var(--ink);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ==========================================================================
+   2. Page Typography Integration
+   ========================================================================== */
 h1, h2, h3, h4, h5, h6 {
-    color: #111111;
-    font-weight: 700;
-    line-height: 1.25;
-    margin-top: 1.5rem;
-    margin-bottom: 1rem;
+  font-family: var(--font-display);
+  color: var(--ink);
+  font-weight: 500;
+  line-height: 1.2;
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
 }
 
 h1 { font-size: 2.25rem; }
-h2 { font-size: 1.75rem; border-bottom: 1px solid rgba(0,0,0,0.08); padding-bottom: 0.3rem; }
+h2 { font-size: 1.75rem; border-bottom: 1px solid var(--line); padding-bottom: 0.3rem; }
 h3 { font-size: 1.35rem; }
 
-/* 3. Layout Restructuring (Simulating a Publii Content Container) */
-.course-container, main, #wrapper {
-    max-width: 800px; /* Publii's default text column standard for perfect readability */
-    margin: 0 auto;
-    padding: 2rem 1.5rem;
-    box-sizing: border-box;
+p {
+  color: var(--ink-soft);
 }
 
-/* 4. Styled Component Elements */
+/* ==========================================================================
+   3. Layout Container
+   ========================================================================== */
+.course-container, main, #wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  box-sizing: border-box;
+}
+
 a {
-    color: #0066cc; /* Switch to your primary theme brand blue/accent color */
-    text-decoration: none;
-    transition: color 0.2s ease-in-out;
+  color: var(--lagoon);
+  text-decoration: underline;
+  text-decoration-color: var(--driftwood);
+  text-underline-offset: 4px;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
 }
 
 a:hover {
-    text-decoration: underline;
+  color: var(--lagoon-deep);
+  text-decoration-color: var(--lagoon);
 }
 
-/* Course Syllabus List Styles */
 ol, ul {
-    padding-left: 1.5rem;
-    margin-bottom: 1.5rem;
+  padding-left: 1.5rem;
+  margin-bottom: 1.5rem;
 }
 
 li {
-    margin-bottom: 0.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--ink);
 }
-
-.btn, 
-button, 
-.start-button {
-    /* Layout & Alignment */
-    display: inline-flex;
-    align-items: center;
-    vertical-align: middle;
-    text-align: center;
-    overflow: hidden;
-    cursor: pointer;
-    
-    /* Structure & Sizing */
-    padding: 0.65rem 1.5rem;
-    font-size: 1rem;
-    font-weight: 600;
-    
-    /* Shape & Borders: Sharp rectangular corners */
-    border-radius: 0; 
-    border: 1px solid #0066cc;
-    
-    /* Core Branding Colors: Solid Blue with White Text */
-    background-color: #0066cc; 
-    color: #ffffff !important;
-    
-    /* Transition Profile */
-    will-change: transform;
-    transition: all 0.24s ease-out;
-}
-
-/* Strict Color Inversion Hover, Active, and Focus States */
-.btn:hover, 
-button:hover,
-.start-button:hover,
-.btn:active, 
-button:active,
-.start-button:active,
-.btn:focus, 
-button:focus,
-.start-button:focus {
-    /* Action: Blue becomes White, White becomes Blue */
-    background-color: #ffffff; 
-    border-color: #0066cc;
-    color: #0066cc !important; 
-    text-decoration: none;
-}
-
-/* Mobile Responsiveness Strategy */
-@media (max-width: 19.9375em) {
-    .btn, 
-    button, 
-    .start-button {
-        width: 100%;
-    }
-}
-
 
 /* ==========================================================================
-   FORCE UNIVERSAL GEOMETRIC SQUARED OVERRIDE
+   4. Drag & Drop Interactive Exercise Components
    ========================================================================== */
-
-/* Target every element, pseudo-element, and structural layout wrap */
-*, 
-*:before, 
-*:after, 
-html, 
-body, 
-div, 
-span, 
-main, 
-section, 
-article, 
-img, 
-a, 
-button, 
-.btn, 
-.button, 
-.start-button, 
-input, 
-select, 
-textarea {
-    border-radius: 0px !important;
-    -webkit-border-radius: 0px !important;
-    -moz-border-radius: 0px !important;
+.header-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 15px;
+  margin-bottom: 20px;
 }
 
+.scenario-title {
+  font-family: var(--font-display);
+  font-size: 22px;
+  margin: 0;
+  font-weight: 500;
+  color: var(--ink);
+}
 
+.step-counter {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--lagoon-deep);
+  background: var(--lagoon-tint);
+  padding: 5px 12px;
+  border-radius: 999px;
+}
 
-/* Map specific styling */
+.instructions {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  margin-bottom: 25px;
+  min-height: 72px;
+}
+
+/* Drag & Drop Workspaces */
+.source-box {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  min-height: 50px;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.item {
+  padding: 12px 28px;
+  background: var(--lagoon);
+  color: #ffffff !important;
+  border-radius: 10px;
+  cursor: grab;
+  font-size: 22px;
+  font-weight: 600;
+  user-select: none;
+  box-shadow: 0 4px 12px rgba(20, 20, 10, 0.12);
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.item:hover {
+  background: var(--lagoon-deep);
+}
+
+.item:active {
+  cursor: grabbing;
+  transform: scale(0.95);
+}
+
+.work-area {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 280px;
+  background: var(--lagoon-tint);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 25px;
+  box-sizing: border-box;
+}
+
+.work-area.horizontal { flex-direction: row; gap: 20px; }
+.work-area.vertical { flex-direction: column; gap: 15px; }
+
+/* Drop Targets */
+.slot {
+  width: 130px;
+  height: 75px;
+  border: 2px dashed var(--driftwood);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 253, 248, 0.75);
+  color: var(--ink-soft);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Fixed Beach Reference Anchor */
+.beach-fixed {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--sand-deep);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 22px;
+  border-radius: 10px;
+  border: 1px solid var(--driftwood);
+}
+
+.horizontal .beach-fixed { width: 90px; height: 230px; }
+.vertical .beach-fixed { width: 100%; height: 55px; order: 4; }
+
+/* Action Panel & Feedback Colors */
+.action-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+}
+
+#result { font-size: 18px; font-weight: 700; min-height: 27px; }
+.pass { color: var(--lagoon); }
+.fail { color: #b91c1c; }
+
+/* ==========================================================================
+   5. Virgin Beach Resort Pill Buttons
+   ========================================================================== */
+.btn,
+button,
+.start-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  text-align: center;
+  cursor: pointer;
+  padding: 15px 30px;
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background-color: var(--lagoon);
+  color: #ffffff !important;
+  text-decoration: none;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.btn:hover,
+button:hover,
+.start-button:hover,
+.btn:active,
+button:active,
+.start-button:active,
+.btn:focus,
+button:focus,
+.start-button:focus {
+  background-color: var(--lagoon-deep);
+  color: #ffffff !important;
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 19.9375em) {
+  .btn,
+  button,
+  .start-button {
+    width: 100%;
+  }
+}
+
+/* ==========================================================================
+   6. Map & Mobile Footer Resizing
+   ========================================================================== */
 #map {
-  background-color: #e5e9f0;
-  border: 1px dashed #ccd4e0;
+  background-color: var(--sand-deep);
+  border: 1px dashed var(--driftwood);
+  border-radius: 12px;
   height: 910px;
 }
 
-/* ==========================================================================
-   MOBILE FOOTER RESIZING FOR THE 0.5 VIEWPORT SCALE
-   ========================================================================== */
-
-/* Target mobile devices where the 0.5 viewport compresses the layout */
 @media (max-width: 768px) {
-    
-    /* 1. Double the padding and text sizes inside the footer */
-    #footer-placeholder footer, 
-    #footer-placeholder .brand-footer,
-    footer, 
-    .brand-footer {
-        padding-top: 40px !important;
-        padding-bottom: 40px !important;
-        font-size: 28px !important; /* Doubles the base text visibility */
-        line-height: 1.6 !important;
-    }
+  #footer-placeholder footer,
+  #footer-placeholder .brand-footer,
+  footer,
+  .brand-footer {
+    padding-top: 40px !important;
+    padding-bottom: 40px !important;
+    font-size: 28px !important;
+    line-height: 1.6 !important;
+  }
 
-    /* 2. Scale up any headings inside the footer */
-    #footer-placeholder h1, #footer-placeholder h2, #footer-placeholder h3, #footer-placeholder h4, #footer-placeholder h5, #footer-placeholder h6,
-    footer h1, footer h2, footer h3, footer h4, footer h5, footer h6 {
-        font-size: 36px !important;
-        margin-bottom: 20px !important;
-    }
+  #footer-placeholder h1, #footer-placeholder h2, #footer-placeholder h3,
+  #footer-placeholder h4, #footer-placeholder h5, #footer-placeholder h6,
+  footer h1, footer h2, footer h3, footer h4, footer h5, footer h6 {
+    font-size: 36px !important;
+    margin-bottom: 20px !important;
+  }
 
-    /* 3. Scale up links and list items */
-    #footer-placeholder a, 
-    #footer-placeholder li,
-    footer a, 
-    footer li {
-        font-size: 28px !important;
-        padding: 10px 0 !important; /* Makes links easier to tap on mobile */
-    }
+  #footer-placeholder a,
+  #footer-placeholder li,
+  footer a,
+  footer li {
+    font-size: 28px !important;
+    padding: 10px 0 !important;
+  }
 
-    /* 4. Scale up icons inside the footer if you have them */
-    #footer-placeholder i, 
-    footer i {
-        font-size: 32px !important;
-    }
+  #footer-placeholder i,
+  footer i {
+    font-size: 32px !important;
+  }
 }
-
