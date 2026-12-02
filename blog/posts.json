@@ -1,20 +1,6 @@
 {
  "posts": [
   {
-   "slug": "2026-11-20-windsurfing-101",
-   "title": "Windsurfing 101",
-   "author": "Lucas Timothy",
-   "summary": "As expert windsurfers, we really have to think back to remember a time when we weren't familiar with every in and out of our favorite sport.",
-   "date": "2026-10-20",
-   "image": "/blog/images/1795130577455-tahe-beach-185.jpg",
-   "imageAlt": "Tahe Windsurf",
-   "draft": false,
-   "modified": "2026-11-20T09:13:36.784Z",
-   "tags": [
-    "coastline"
-   ]
-  },
-  {
    "slug": "2026-10-11-san-juan-coast-line",
    "title": "San Juan Coast Line",
    "author": "Lucas Timothy",
