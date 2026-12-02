@@ -308,20 +308,6 @@
     "farmland"
    ],
    "modified": "2026-11-28T04:10:50.508Z"
-  },
-  {
-   "slug": "2026-11-29-watercrafts-inventory",
-   "title": "Watercrafts Inventory",
-   "author": "Lucas Timothy",
-   "summary": "Itemized listing of all the watercrafts in San Juan Coastline.",
-   "date": "2026-11-29",
-   "image": "",
-   "imageAlt": "",
-   "draft": false,
-   "tags": [
-    "coastline"
-   ],
-   "modified": "2026-11-29T01:36:32.345Z"
   }
  ]
 }
