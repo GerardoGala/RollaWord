@@ -1,0 +1,36 @@
+/* Jacob's Coconut Farm blog: the look of the Coastline / Farmland tags and of the post list on the index.
+   Edit this file in VSCodium and push to GitHub. No Cloudflare / Worker change is needed.
+   (The blog theme forces some link colours with !important, so the tag rules below use !important too.) */
+
+/* ----- the post list on blog/index.html ----- */
+.sjc-list{list-style:none;margin:0;padding:0}
+.sjc-item{display:flex;gap:1rem;padding:1.25rem 0;border-bottom:1px solid rgba(0,0,0,.12)}
+.sjc-item img{width:140px;height:95px;object-fit:cover;border-radius:6px;flex:none}
+.sjc-item h2{margin:0 0 .25rem;font-size:1.3rem}
+.sjc-meta{font-size:.9rem;opacity:.7;margin:0 0 .5rem}
+@media(max-width:560px){
+  .sjc-item{flex-direction:column}
+  .sjc-item img{width:100%;height:auto;aspect-ratio:16/9}
+}
+
+/* ----- the Section filter on blog/index.html ----- */
+.sjc-section{margin:0 0 1rem}
+.sjc-section-label{font-weight:bold;margin:0 0 .4rem}
+
+/* ----- the tag chips: one look for the post pages and the index filter ----- */
+.sjc-tags{margin:0 0 1rem}
+a.sjc-chip{
+  display:inline-block!important;
+  margin:0 .4rem .4rem 0!important;
+  padding:.2rem .7rem!important;
+  border:2px solid #006ABC!important;
+  border-radius:0!important;            /* square corners, like the rest of the site */
+  background:transparent;
+  color:#006ABC!important;
+  font-size:.85rem!important;
+  font-weight:bold!important;
+  text-decoration:none!important;
+  cursor:pointer;
+}
+/* selected chip on the index (filter.js also sets these directly, to be sure) */
+a.sjc-chip.on{background:#006ABC!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
