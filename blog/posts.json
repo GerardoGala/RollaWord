@@ -1,18 +1,341 @@
 {
  "posts": [
   {
-   "slug": "2026-12-02-coastline-post",
-   "title": "Coastline Post",
+   "slug": "2026-11-20-potluck-and-night-paddling",
+   "title": "Potluck and Night Paddling",
    "author": "Lucas Timothy",
-   "summary": "Coastline Post for testing only",
-   "date": "2026-12-02",
+   "summary": "The beach is more fun at night and when there's food.",
+   "date": "2026-11-19",
+   "image": "/blog/images/1795135689254-1000016491.jpg",
+   "imageAlt": "Portable Butane Stove",
+   "draft": false,
+   "modified": "2026-11-20T09:10:54.171Z",
+   "tags": [
+    "coastline"
+   ]
+  },
+  {
+   "slug": "2026-11-14-paddling-to-club-laiya",
+   "title": "Paddling to Club Laiya",
+   "author": "Lucas Timothy",
+   "summary": "Paddling with Prav to Club Laiya at night so we can see the lights on the cocoons.",
+   "date": "2026-11-14",
+   "image": "/blog/images/1795140570000-1000016388.jpg",
+   "imageAlt": "Prav and Divine",
+   "draft": false,
+   "modified": "2026-11-20T09:11:15.774Z",
+   "tags": [
+    "coastline"
+   ]
+  },
+  {
+   "slug": "2026-11-20-sailing-vocabulary",
+   "title": "Sailing Vocabulary",
+   "author": "Lucas Timothy",
+   "summary": "Sailors's jargon could be so confusing sometimes. Here is a vocabulary that could help.",
+   "date": "2026-11-07",
+   "image": "",
+   "imageAlt": "",
+   "draft": false,
+   "modified": "2026-11-20T09:12:12.799Z",
+   "tags": [
+    "coastline"
+   ]
+  },
+  {
+   "slug": "2026-11-04-my-trip-to-hugom",
+   "title": "My Trip to Hugom",
+   "author": "Lucas Timothy",
+   "summary": "I have lived in the Philippines for eight years. Only recently did I find a beach with remarkably clean water.",
+   "date": "2026-11-04",
+   "image": "",
+   "imageAlt": "",
+   "draft": false,
+   "modified": "2026-11-20T09:12:34.057Z",
+   "tags": [
+    "coastline"
+   ]
+  },
+  {
+   "slug": "2026-10-27-the-allure-of-dinghy-sailing",
+   "title": "The Allure of Dinghy Sailing",
+   "author": "Lucas Timothy",
+   "summary": "For newcomers, dinghy sailing offers an accessible and exciting introduction to the sport of sailing.",
+   "date": "2026-10-27",
+   "image": "",
+   "imageAlt": "",
+   "draft": false,
+   "modified": "2026-11-20T09:13:07.578Z",
+   "tags": [
+    "coastline"
+   ]
+  },
+  {
+   "slug": "2026-11-20-windsurfing-101",
+   "title": "Windsurfing 101",
+   "author": "Lucas Timothy",
+   "summary": "As expert windsurfers, we really have to think back to remember a time when we weren't familiar with every in and out of our favorite sport.",
+   "date": "2026-10-20",
+   "image": "/blog/images/1795130577455-tahe-beach-185.jpg",
+   "imageAlt": "Tahe Windsurf",
+   "draft": false,
+   "modified": "2026-11-20T09:13:36.784Z",
+   "tags": [
+    "coastline"
+   ]
+  },
+  {
+   "slug": "2026-10-11-san-juan-coast-line",
+   "title": "San Juan Coast Line",
+   "author": "Lucas Timothy",
+   "summary": "San Juan, Batangas remains one of Southern Luzon's premier beach destinations, known for its stretch of white-sand shores in Laiya and vibrant marine ecosystems.",
+   "date": "2026-10-11",
+   "image": "",
+   "imageAlt": "",
+   "draft": false,
+   "modified": "2026-11-20T09:13:58.418Z",
+   "tags": [
+    "coastline"
+   ]
+  },
+  {
+   "slug": "2026-11-19-blog-test",
+   "title": "Balancing Paradise and Progress",
+   "author": "Lucas Timothy",
+   "summary": "What’s Happening Along the San Juan, Batangas Coastline",
+   "date": "2026-10-02",
+   "image": "",
+   "imageAlt": "",
+   "draft": false,
+   "modified": "2026-11-20T09:14:56.167Z",
+   "tags": [
+    "coastline"
+   ]
+  },
+  {
+   "slug": "2026-11-20-police-encounter-with-npa",
+   "title": "Police Encounter with NPA",
+   "author": "Lucas Timothy",
+   "summary": "Deadly police encounter with NPA in San Juan, Batangas leaves two dead.",
+   "date": "2026-11-20",
+   "image": "",
+   "imageAlt": "",
+   "draft": false,
+   "tags": [
+    "coastline",
+    "farmland"
+   ],
+   "modified": "2026-11-20T22:52:33.461Z"
+  },
+  {
+   "slug": "2026-10-18-san-juan-sunset",
+   "title": "San Juan Sunset",
+   "author": "Lucas Timothy",
+   "summary": "Watch the sky burn orange and gold over the water, and discover why a San Juan sunset is worth slowing down for.",
+   "date": "2026-10-18",
+   "image": "/blog/images/1795184781348-1000015996.jpg",
+   "imageAlt": "San Juan sunset",
+   "draft": false,
+   "tags": [
+    "coastline"
+   ],
+   "modified": "2026-11-21T01:15:49.925Z"
+  },
+  {
+   "slug": "2026-08-14-tilapia-farming",
+   "title": "Tilapia Farming",
+   "author": "Lucas Timothy",
+   "summary": "Learn how to start small-scale tilapia farming: pond setup, stocking, feeding, and water care, with practical tips from a backyard pond.",
+   "date": "2026-08-14",
+   "image": "/blog/images/1795224751619-1000014624.jpg",
+   "imageAlt": "Tilapia Farming",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-11-21T01:37:55.710Z"
+  },
+  {
+   "slug": "2026-10-08-jacob-and-the-goats",
+   "title": "Jacob and the Goats",
+   "author": "Gerardo Gala",
+   "summary": "Jacob playing with the goats.",
+   "date": "2026-10-08",
+   "image": "/blog/images/1795175498874-1000015872.jpg",
+   "imageAlt": "Jacob and the goats",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-11-21T03:04:57.338Z"
+  },
+  {
+   "slug": "2026-10-07-saling-and-padling",
+   "title": "Things To Do On The Water",
+   "author": "Lucas Timothy",
+   "summary": "If you want a beach escape that's close to Manila but far from the crowds, head to San Juan, Batangas. The town stretches along the Tayabas Bay coast, and mornings here feel unhurried.",
+   "date": "2026-10-07",
+   "image": "/blog/images/1795164638962-1000015859.jpg",
+   "imageAlt": "Sailing and Paddling",
+   "draft": false,
+   "tags": [
+    "coastline"
+   ],
+   "modified": "2026-11-21T03:47:08.995Z"
+  },
+  {
+   "slug": "2026-11-20-longboarding-at-the-beach",
+   "title": "Longboarding at the beach",
+   "author": "Lucas Timothy",
+   "summary": "Longboarding is a good alternative when you can't go sailing because the tide is too low.",
+   "date": "2026-10-04",
+   "image": "/blog/images/1795159352602-1000016089.jpg",
+   "imageAlt": "Longboarding",
+   "draft": false,
+   "tags": [
+    "coastline"
+   ],
+   "modified": "2026-11-21T03:49:38.903Z"
+  },
+  {
+   "slug": "2026-01-22-selecta-nursing-magnolia",
+   "title": "Selecta Nursing Magnolia",
+   "author": "Lucas Timothy",
+   "summary": "Nursing their baby is second nature to animals. Selecta cares for her baby every day by letting it nurse. Mothers in the animal world do this naturally, without being taught.",
+   "date": "2026-01-22",
+   "image": "/blog/images/1795226782286-1000006572.jpg",
+   "imageAlt": "Selecta Nursing Magnolia",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-11-21T03:57:32.057Z"
+  },
+  {
+   "slug": "2026-11-21-growing",
+   "title": "Growing Mulberry",
+   "author": "Lucas Timothy",
+   "summary": "Learn about the mulberry plant: its sweet berries, how to know when they are ripe, and the many ways to use the fruit and leaves.",
+   "date": "2026-08-27",
+   "image": "/blog/images/1795248862532-1000014768.jpg",
+   "imageAlt": "Growing Mulberry",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-11-21T08:32:54.442Z"
+  },
+  {
+   "slug": "2025-12-13-horseback-riding-at-the-coconut-farm",
+   "title": "Horseback Riding at the Coconut Farm",
+   "author": "Lucas Timothy",
+   "summary": "Horseback riding at the farm is a nice form of relaxation. The rhythm of the walk helps slow your thoughts.",
+   "date": "2025-12-13",
+   "image": "/blog/images/1795299450363-1000006341.jpg",
+   "imageAlt": "Teacher Divine and David Riding Oreo and Selecta",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-11-21T23:48:36.497Z"
+  },
+  {
+   "slug": "2026-11-17-feeding-the-goats-and-ducks",
+   "title": "Feeding The Goats And Ducks",
+   "author": "Lucas Timothy",
+   "summary": "Feeding time on the farm: goats and ducks eating together. See how a simple daily routine keeps our animals healthy and happy",
+   "date": "2026-11-17",
+   "image": "/blog/images/1795230161656-1000015592.jpg",
+   "imageAlt": "Feeding the Goats And Ducks",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-11-23T02:35:15.119Z"
+  },
+  {
+   "slug": "2026-11-24-practicing-safety-while-canoeing",
+   "title": "Practicing Safety while Canoeing",
+   "author": "Lucas Timothy",
+   "summary": "Stay safe on the water with essential canoeing tips covering life jacket fit, cold-water prep, maintaining balance, avoiding river hazards, and capsize rescue.",
+   "date": "2026-11-24",
+   "image": "/blog/images/1795521052342-459.jpg",
+   "imageAlt": "Practicing safety while canoeing",
+   "draft": false,
+   "tags": [
+    "coastline"
+   ],
+   "modified": "2026-11-24T11:56:43.904Z"
+  },
+  {
+   "slug": "2026-11-26-paddling-after-sark",
+   "title": "Paddling After dark",
+   "author": "Lucas Timothy",
+   "summary": "There is a quiet magic to staying out on the water as the day fades into evening. Late yesterday afternoon, we paddled along the calm coastline of San Juan, Batangas, watching the bright sky slowly surrender to dusk",
+   "date": "2026-11-26",
+   "image": "/blog/images/1795767918231-1000016674.jpg",
+   "imageAlt": "Paddling After Dark",
+   "draft": false,
+   "tags": [
+    "coastline"
+   ],
+   "modified": "2026-11-27T08:41:50.736Z"
+  },
+  {
+   "slug": "2026-11-26-my-first-guava-fruit",
+   "title": "My First Guava Fruit",
+   "author": "Lucas Timothy",
+   "summary": "Celebrating the first guava harvest from the farmland—freshly picked, sliced open, and enjoyed the classic way with a pinch of coarse salt.",
+   "date": "2026-11-26",
+   "image": "/blog/images/1795769497983-1000016685.jpg",
+   "imageAlt": "My First Guava Fruit",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-11-27T09:09:41.385Z"
+  },
+  {
+   "slug": "2026-11-28-harvesting-banana",
+   "title": "Harvesting Banana",
+   "author": "Lucas Timothy",
+   "summary": "Fresh off the tree! We gathered a small bunch of green bananas from the garden and set them out to ripen. Here’s a look at today’s simple harvest.",
+   "date": "2026-11-28",
+   "image": "/blog/images/1795827711578-1000016725.jpg",
+   "imageAlt": "Harvesting Banana",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-11-28T04:10:50.508Z"
+  },
+  {
+   "slug": "2026-11-29-temporary-boat-storage-area",
+   "title": "Temporary Boat Storage Area",
+   "author": "Lucas Timothy",
+   "summary": "Temporary Boat Storage Until we sell our place in Playa Laiya Village.",
+   "date": "2026-11-29",
+   "image": "/blog/images/1795913102506-1000016740.jpg",
+   "imageAlt": "Phase 4 Block4 Lot19",
+   "draft": false,
+   "tags": [
+    "coastline"
+   ],
+   "modified": "2026-11-29T00:53:00.707Z"
+  },
+  {
+   "slug": "2026-11-29-watercrafts-inventory",
+   "title": "Watercrafts Inventory",
+   "author": "Lucas Timothy",
+   "summary": "Itemized listing of all the watercrafts in San Juan Coastline.",
+   "date": "2026-11-29",
    "image": "",
    "imageAlt": "",
    "draft": false,
    "tags": [
     "coastline"
    ],
-   "modified": "2026-12-02T13:04:44.263Z"
+   "modified": "2026-11-29T01:36:32.345Z"
   }
  ]
 }
