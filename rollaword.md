@@ -5,7 +5,7 @@
 This document has two parts, plus a short section on Google Analytics, which covers the whole site.
 
 - **Part 1: The games.** RollaWord, RollaSail, their leaderboard, and the leaderboard admin page (`firebaseadmin.html`).
-- **Part 2: The blog.** The San Juan Coastline blog, the Cloudflare Worker behind its editor, and Google Analytics.
+- **Part 2: The blog.** The Jacob's Coconut Farm blog, the Cloudflare Worker behind its editor, and Google Analytics.
 
 Both live on one website and in one GitHub repository, but they work differently, so each has its own section.
 
@@ -125,7 +125,7 @@ The Firebase config in the page (including its `apiKey`) is public by design and
 
 ---
 
-# Part 2: The blog (San Juan Coastline)
+# Part 2: The blog (Jacob's Coconut Farm)
 
 This is the Cloudflare Worker behind `blog/admin.html`. In this part, `admin.js` means `blog/admin.js`, not the leaderboard's `admin.js` from Part 1.
 
