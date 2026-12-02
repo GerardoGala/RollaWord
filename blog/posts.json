@@ -223,20 +223,6 @@
     "farmland"
    ],
    "modified": "2026-11-23T02:35:15.119Z"
-  },
-  {
-   "slug": "2026-11-26-my-first-guava-fruit",
-   "title": "My First Guava Fruit",
-   "author": "Lucas Timothy",
-   "summary": "Celebrating the first guava harvest from the farmland—freshly picked, sliced open, and enjoyed the classic way with a pinch of coarse salt.",
-   "date": "2026-11-26",
-   "image": "/blog/images/1795769497983-1000016685.jpg",
-   "imageAlt": "My First Guava Fruit",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-11-27T09:09:41.385Z"
   }
  ]
 }
