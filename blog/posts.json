@@ -1,20 +1,6 @@
 {
  "posts": [
   {
-   "slug": "2026-12-02-farm-post",
-   "title": "Farm Post",
-   "author": "Lucas Timothy",
-   "summary": "Farm Post for testing only",
-   "date": "2026-12-02",
-   "image": "",
-   "imageAlt": "",
-   "draft": false,
-   "tags": [
-    "coastline"
-   ],
-   "modified": "2026-12-02T13:03:28.482Z"
-  },
-  {
    "slug": "2026-12-02-coastline-post",
    "title": "Coastline Post",
    "author": "Lucas Timothy",
@@ -27,6 +13,20 @@
     "coastline"
    ],
    "modified": "2026-12-02T13:04:44.263Z"
+  },
+  {
+   "slug": "2026-12-02-farm-post",
+   "title": "Farm Post",
+   "author": "Lucas Timothy",
+   "summary": "Farm Post for testing only",
+   "date": "2026-12-02",
+   "image": "",
+   "imageAlt": "",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-02T13:06:21.489Z"
   }
  ]
 }
