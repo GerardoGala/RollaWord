@@ -1,18 +1,3 @@
 {
- "posts": [
-  {
-   "slug": "2026-08-14-tilapia-farming",
-   "title": "Tilapia Farming",
-   "author": "Lucas Timothy",
-   "summary": "Learn how to start small-scale tilapia farming: pond setup, stocking, feeding, and water care, with practical tips from a backyard pond.",
-   "date": "2026-08-14",
-   "image": "/blog/images/1795224751619-1000014624.jpg",
-   "imageAlt": "Tilapia Farming",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-11-21T01:37:55.710Z"
-  }
- ]
+ "posts": []
 }
