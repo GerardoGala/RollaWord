@@ -15,20 +15,6 @@
    ]
   },
   {
-   "slug": "2026-11-19-blog-test",
-   "title": "Balancing Paradise and Progress",
-   "author": "Lucas Timothy",
-   "summary": "What’s Happening Along the San Juan, Batangas Coastline",
-   "date": "2026-10-02",
-   "image": "",
-   "imageAlt": "",
-   "draft": false,
-   "modified": "2026-11-20T09:14:56.167Z",
-   "tags": [
-    "coastline"
-   ]
-  },
-  {
    "slug": "2026-11-29-temporary-boat-storage-area",
    "title": "Temporary Boat Storage Area",
    "author": "Lucas Timothy",
@@ -240,6 +226,23 @@
     "windsurf"
    ],
    "modified": "2026-12-03T06:07:42.337Z"
+  },
+  {
+   "slug": "2026-11-19-blog-test",
+   "title": "Balancing Paradise and Progress",
+   "author": "Lucas Timothy",
+   "summary": "What’s Happening Along the San Juan, Batangas Coastline",
+   "date": "2026-10-02",
+   "image": "",
+   "imageAlt": "",
+   "draft": false,
+   "tags": [
+    "sailboat",
+    "sup",
+    "kayak",
+    "windsurf"
+   ],
+   "modified": "2026-12-03T06:08:05.710Z"
   }
  ]
 }
