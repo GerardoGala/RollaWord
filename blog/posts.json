@@ -29,20 +29,6 @@
    ]
   },
   {
-   "slug": "2026-10-07-saling-and-padling",
-   "title": "Things To Do On The Water",
-   "author": "Lucas Timothy",
-   "summary": "If you want a beach escape that's close to Manila but far from the crowds, head to San Juan, Batangas. The town stretches along the Tayabas Bay coast, and mornings here feel unhurried.",
-   "date": "2026-10-07",
-   "image": "/blog/images/1795164638962-1000015859.jpg",
-   "imageAlt": "Sailing and Paddling",
-   "draft": false,
-   "tags": [
-    "coastline"
-   ],
-   "modified": "2026-11-21T03:47:08.995Z"
-  },
-  {
    "slug": "2026-11-20-longboarding-at-the-beach",
    "title": "Longboarding at the beach",
    "author": "Lucas Timothy",
@@ -236,6 +222,21 @@
     "windsurf"
    ],
    "modified": "2026-12-03T06:06:32.118Z"
+  },
+  {
+   "slug": "2026-10-07-saling-and-padling",
+   "title": "Things To Do On The Water",
+   "author": "Lucas Timothy",
+   "summary": "If you want a beach escape that's close to Manila but far from the crowds, head to San Juan, Batangas. The town stretches along the Tayabas Bay coast, and mornings here feel unhurried.",
+   "date": "2026-10-07",
+   "image": "/blog/images/1795164638962-1000015859.jpg",
+   "imageAlt": "Sailing and Paddling",
+   "draft": false,
+   "tags": [
+    "sailboat",
+    "sup"
+   ],
+   "modified": "2026-12-03T06:07:13.113Z"
   }
  ]
 }
