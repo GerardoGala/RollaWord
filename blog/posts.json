@@ -1,20 +1,6 @@
 {
  "posts": [
   {
-   "slug": "2026-11-20-potluck-and-night-paddling",
-   "title": "Potluck and Night Paddling",
-   "author": "Lucas Timothy",
-   "summary": "The beach is more fun at night and when there's food.",
-   "date": "2026-11-19",
-   "image": "/blog/images/1795135689254-1000016491.jpg",
-   "imageAlt": "Portable Butane Stove",
-   "draft": false,
-   "modified": "2026-11-20T09:10:54.171Z",
-   "tags": [
-    "coastline"
-   ]
-  },
-  {
    "slug": "2026-11-14-paddling-to-club-laiya",
    "title": "Paddling to Club Laiya",
    "author": "Lucas Timothy",
@@ -226,6 +212,21 @@
     "windsurf"
    ],
    "modified": "2026-12-03T06:02:26.105Z"
+  },
+  {
+   "slug": "2026-11-20-potluck-and-night-paddling",
+   "title": "Potluck and Night Paddling",
+   "author": "Lucas Timothy",
+   "summary": "The beach is more fun at night and when there's food.",
+   "date": "2026-11-19",
+   "image": "/blog/images/1795135689254-1000016491.jpg",
+   "imageAlt": "Portable Butane Stove",
+   "draft": false,
+   "tags": [
+    "sup",
+    "kayak"
+   ],
+   "modified": "2026-12-03T06:02:50.328Z"
   }
  ]
 }
