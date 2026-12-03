@@ -43,20 +43,6 @@
    ]
   },
   {
-   "slug": "2026-10-18-san-juan-sunset",
-   "title": "San Juan Sunset",
-   "author": "Lucas Timothy",
-   "summary": "Watch the sky burn orange and gold over the water, and discover why a San Juan sunset is worth slowing down for.",
-   "date": "2026-10-18",
-   "image": "/blog/images/1795184781348-1000015996.jpg",
-   "imageAlt": "San Juan sunset",
-   "draft": false,
-   "tags": [
-    "coastline"
-   ],
-   "modified": "2026-11-21T01:15:49.925Z"
-  },
-  {
    "slug": "2026-10-07-saling-and-padling",
    "title": "Things To Do On The Water",
    "author": "Lucas Timothy",
@@ -230,6 +216,23 @@
     "windsurf"
    ],
    "modified": "2026-12-03T06:04:44.567Z"
+  },
+  {
+   "slug": "2026-10-18-san-juan-sunset",
+   "title": "San Juan Sunset",
+   "author": "Lucas Timothy",
+   "summary": "Watch the sky burn orange and gold over the water, and discover why a San Juan sunset is worth slowing down for.",
+   "date": "2026-10-18",
+   "image": "/blog/images/1795184781348-1000015996.jpg",
+   "imageAlt": "San Juan sunset",
+   "draft": false,
+   "tags": [
+    "sailboat",
+    "sup",
+    "kayak",
+    "windsurf"
+   ],
+   "modified": "2026-12-03T06:05:22.629Z"
   }
  ]
 }
