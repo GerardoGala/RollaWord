@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="/blog/admin.css">
 <script src="https://accounts.google.com/gsi/client" async defer></script>
 <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js" defer></script>
-<script src="/blog/admin.js?v=2" defer></script>
+<script src="/blog/admin.js?v=3" defer></script>
 </head>
 <body>
 
@@ -46,9 +46,11 @@
       <button id="new-post" type="button" class="primary">+ New post</button>
     </div>
     <div class="field-label">Section</div>
-    <div id="list-filter" style="display:flex;gap:.6rem;margin:0 0 1rem">
-      <button type="button" data-f="coastline" aria-pressed="false" style="flex:1;padding:.8rem;font-size:1.05rem;font-weight:bold;border:2px solid #006ABC;border-radius:8px;cursor:pointer;background:#fff;color:#006ABC">Coastline</button>
-      <button type="button" data-f="farmland" aria-pressed="false" style="flex:1;padding:.8rem;font-size:1.05rem;font-weight:bold;border:2px solid #006ABC;border-radius:8px;cursor:pointer;background:#fff;color:#006ABC">Farmland</button>
+    <div id="list-filter" style="display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 1rem">
+      <button type="button" data-f="sailboat" aria-pressed="false" style="flex:1 1 40%;padding:.8rem;font-size:1.05rem;font-weight:bold;border:2px solid #006ABC;border-radius:8px;cursor:pointer;background:#fff;color:#006ABC">Sailboat</button>
+      <button type="button" data-f="sup" aria-pressed="false" style="flex:1 1 40%;padding:.8rem;font-size:1.05rem;font-weight:bold;border:2px solid #006ABC;border-radius:8px;cursor:pointer;background:#fff;color:#006ABC">SUP</button>
+      <button type="button" data-f="kayak" aria-pressed="false" style="flex:1 1 40%;padding:.8rem;font-size:1.05rem;font-weight:bold;border:2px solid #006ABC;border-radius:8px;cursor:pointer;background:#fff;color:#006ABC">Kayak</button>
+      <button type="button" data-f="windsurf" aria-pressed="false" style="flex:1 1 40%;padding:.8rem;font-size:1.05rem;font-weight:bold;border:2px solid #006ABC;border-radius:8px;cursor:pointer;background:#fff;color:#006ABC">Windsurf</button>
     </div>
     <div id="post-list">Loading&hellip;</div>
     <p class="owner">Site owner only:
@@ -88,9 +90,11 @@
     </div>
 
     <div class="field-label">Section</div>
-    <div id="tag-buttons" style="display:flex;gap:.6rem;margin:0 0 1rem">
-      <button type="button" data-tag="coastline" aria-pressed="true" style="flex:1;padding:.8rem;font-size:1.05rem;font-weight:bold;border:2px solid #006ABC;border-radius:8px;cursor:pointer">Coastline</button>
-      <button type="button" data-tag="farmland" aria-pressed="false" style="flex:1;padding:.8rem;font-size:1.05rem;font-weight:bold;border:2px solid #006ABC;border-radius:8px;cursor:pointer">Farmland</button>
+    <div id="tag-buttons" style="display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 1rem">
+      <button type="button" data-tag="sailboat" aria-pressed="false" style="flex:1 1 40%;padding:.8rem;font-size:1.05rem;font-weight:bold;border:2px solid #006ABC;border-radius:8px;cursor:pointer">Sailboat</button>
+      <button type="button" data-tag="sup" aria-pressed="false" style="flex:1 1 40%;padding:.8rem;font-size:1.05rem;font-weight:bold;border:2px solid #006ABC;border-radius:8px;cursor:pointer">SUP</button>
+      <button type="button" data-tag="kayak" aria-pressed="false" style="flex:1 1 40%;padding:.8rem;font-size:1.05rem;font-weight:bold;border:2px solid #006ABC;border-radius:8px;cursor:pointer">Kayak</button>
+      <button type="button" data-tag="windsurf" aria-pressed="false" style="flex:1 1 40%;padding:.8rem;font-size:1.05rem;font-weight:bold;border:2px solid #006ABC;border-radius:8px;cursor:pointer">Windsurf</button>
     </div>
 
     <label class="check">

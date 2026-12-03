@@ -1,11 +1,11 @@
-/* Coastline / Farmland filter for blog/index.html.
+/* Sailboat / SUP / Kayak / Windsurf filter for blog/index.html.
    Tap a chip to show only that section; tap it again to show everything.
-   Also understands blog/index.html?tag=coastline and ?tag=farmland (the chips on each post page link there).
+   Also understands blog/index.html?tag=sailboat, ?tag=sup, ?tag=kayak and ?tag=windsurf (the chips on each post page link there).
    Edit this file in VSCodium and push to GitHub. No Cloudflare / Worker change is needed. */
 (function () {
   'use strict';
   var cur = new URLSearchParams(location.search).get('tag');
-  if (cur !== 'coastline' && cur !== 'farmland') cur = 'all';
+  if (['sailboat', 'sup', 'kayak', 'windsurf'].indexOf(cur) < 0) cur = 'all';
 
   var items = document.querySelectorAll('.sjc-item');
   var chips = document.querySelectorAll('.sjc-filter a');

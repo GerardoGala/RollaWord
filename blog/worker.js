@@ -13,6 +13,10 @@
     and saves all of them to GitHub in ONE commit, so Vercel deploys once.
   - Only writes inside the blog folder.
 
+  LOOK AND FILTER ARE NOT IN THIS WORKER
+  - The look of the pages is in blog/blog.css and the Coastline / Farmland filter is in blog/filter.js.
+    Both are normal files in the repo: edit them in VSCodium and push. No change here, no Rebuild.
+
   TAGS (new)
   - There are exactly two tags: coastline and farmland. A post has one or both.
   - A post with no tag saved yet counts as coastline.
@@ -31,7 +35,7 @@ const BRANCH = 'main';
 const ALLOWED_ORIGINS = ['https://www.rollaword.com', 'https://rollaword.com'];
 
 const SITE = 'https://rollaword.com';
-const SITE_NAME = 'San Juan Coastline';
+const SITE_NAME = 'Virgin Beach Sailing Academy';
 const POSTS_DIR = 'blog/posts';
 const MANIFEST = 'blog/posts.json';
 const TEMPLATE = 'blog/template.html';
@@ -51,9 +55,8 @@ const REBUILD_BATCH = 25;
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
 // the only two tags: key (stored in posts.json) and the name shown to readers
-const TAG_KEYS = ['coastline', 'farmland'];
-const TAG_NAMES = { coastline: 'Coastline', farmland: 'Farmland' };
-
+const TAG_KEYS = ['sailboat', 'sup', 'kayak', 'windsurf'];
+const TAG_NAMES = { sailboat: 'Sailboat', sup: 'SUP', kayak: 'Kayak', windsurf: 'Windsurf' };
 class Fail extends Error {
   constructor(status, message, conflict) {
     super(message);
@@ -117,15 +120,18 @@ function fill(str, map) {
 function postTags(p) {
   const have = Array.isArray(p && p.tags) ? p.tags : [];
   const t = TAG_KEYS.filter((k) => have.indexOf(k) >= 0);
-  return t.length ? t : ['coastline'];
+       return t;
 }
+
+// The Worker only writes the markup. How it LOOKS is in blog/blog.css and how the filter BEHAVES is in
+// blog/filter.js: both are ordinary files in the repo, so they can be changed without touching this Worker.
+const CSS_LINK = '<link rel="stylesheet" href="/blog/blog.css">';
+const FILTER_SCRIPT = '<script src="/blog/filter.js" defer></script>';
 
 function tagChips(p) {
   const chips = postTags(p).map((k) =>
-    '<a href="' + SITE + '/blog/index.html?tag=' + k + '" style="display:inline-block;margin:0 .4rem .4rem 0;padding:.2rem .7rem;' +
-    'border:2px solid #006ABC;border-radius:999px;color:#006ABC;font-size:.85rem;font-weight:bold;text-decoration:none">' +
-    TAG_NAMES[k] + '</a>').join('');
-  return '<div class="sjc-tags" style="margin:0 0 1rem">' + chips + '</div>';
+    '<a class="sjc-chip" href="' + SITE + '/blog/index.html?tag=' + k + '">' + TAG_NAMES[k] + '</a>').join('');
+  return CSS_LINK + '<div class="sjc-tags">' + chips + '</div>';
 }
 
 /* ---------- Google sign-in ---------- */
@@ -331,39 +337,16 @@ function renderIndex(tpl, posts) {
       : '';
     const label = tags.map((k) => TAG_NAMES[k]).join(' &middot; ');
     return '<li class="sjc-item" data-tags="' + tags.join(' ') + '">' + img + '<div><h2><a href="' + url + '">' + esc(p.title) + '</a></h2>' +
-      '<p class="sjc-meta">' + esc(humanDate(p.date)) + ' &middot; ' + esc(p.author) + ' &middot; ' + label + '</p><p>' + esc(p.summary) + '</p></div></li>';
+      '<p class="sjc-meta">' + esc(humanDate(p.date)) + ' &middot; ' + esc(p.author) + (label ? ' &middot; ' + label : '') + '</p><p>' + esc(p.summary) + '</p></div></li>';
   }).join('');
-  const css = '<style>.sjc-list{list-style:none;margin:0;padding:0}.sjc-item{display:flex;gap:1rem;padding:1.25rem 0;' +
-    'border-bottom:1px solid rgba(0,0,0,.12)}.sjc-item img{width:140px;height:95px;object-fit:cover;border-radius:6px;flex:none}' +
-    '.sjc-item h2{margin:0 0 .25rem;font-size:1.3rem}.sjc-meta{font-size:.9rem;opacity:.7;margin:0 0 .5rem}' +
-    '.sjc-section{margin:0 0 1rem}.sjc-section-label{font-weight:bold;margin:0 0 .4rem}' +
-    '.sjc-filter{display:flex;gap:.6rem}' +
-    '.sjc-filter button{flex:1;padding:.8rem;font-size:1.05rem;font-weight:bold;font-family:inherit;border:2px solid #006ABC;' +
-    'border-radius:8px;background:#fff;color:#006ABC;cursor:pointer}' +
-    '.sjc-filter button.on{background:#006ABC;color:#fff}' +
-    '@media(max-width:560px){.sjc-item{flex-direction:column}.sjc-item img{width:100%;height:auto;aspect-ratio:16/9}}</style>';
-  // Same two big Section buttons as the editor. Tap one to show only that section; tap it again to show everything.
+  // Section filter: tap a chip to show only that section (the behaviour is in blog/filter.js, the look in blog/blog.css).
   const filter = '<div class="sjc-section"><div class="sjc-section-label">Section</div><div class="sjc-filter">' +
-    TAG_KEYS.map((k) => '<button type="button" data-f="' + k + '">' + TAG_NAMES[k] + '</button>').join('') +
+    TAG_KEYS.map((k) => '<a class="sjc-chip" href="' + SITE + '/blog/index.html?tag=' + k + '" data-f="' + k + '">' + TAG_NAMES[k] + '</a>').join('') +
     '</div></div>';
-  // Runs in the visitor's browser. Also understands ?tag=coastline / ?tag=farmland (the chips on each post link there).
-  const script = '<script>(function(){var cur=new URLSearchParams(location.search).get("tag");' +
-    'if(cur!=="coastline"&&cur!=="farmland")cur="all";' +
-    'var items=document.querySelectorAll(".sjc-item"),btns=document.querySelectorAll(".sjc-filter button");' +
-    'function apply(){var n=0;items.forEach(function(li){' +
-    'var show=cur==="all"||(" "+li.getAttribute("data-tags")+" ").indexOf(" "+cur+" ")>=0;' +
-    'li.style.display=show?"":"none";if(show)n++;});' +
-    'btns.forEach(function(b){var on=b.getAttribute("data-f")===cur;b.className=on?"on":"";b.setAttribute("aria-pressed",on?"true":"false");});' +
-    'var c=document.getElementById("sjc-count");if(c)c.textContent="("+n+")";' +
-    'var e=document.getElementById("sjc-empty");if(e)e.style.display=n?"none":"";}' +
-    'btns.forEach(function(b){b.addEventListener("click",function(){var f=b.getAttribute("data-f");' +
-    'cur=cur===f?"all":f;' +
-    'try{history.replaceState(null,"",cur==="all"?location.pathname:location.pathname+"?tag="+cur);}catch(x){}' +
-    'apply();});});apply();})();</script>';
   const main = '<main class="post"><article class="content"><div class="hero hero--noimage"><header class="hero__content"><div class="wrapper">' +
-    '<h1>Blog <sup id="sjc-count">(' + list.length + ')</sup></h1></div></header></div><div class="entry-wrapper content__entry">' + css + filter +
+    '<h1>Blog <sup id="sjc-count">(' + list.length + ')</sup></h1></div></header></div><div class="entry-wrapper content__entry">' + CSS_LINK + filter +
     (items ? '<ul class="sjc-list">' + items + '</ul>' : '') +
-    '<p id="sjc-empty"' + (items ? ' style="display:none"' : '') + '>No posts here yet. Please check back soon.</p>' + script +
+    '<p id="sjc-empty"' + (items ? ' style="display:none"' : '') + '>No posts here yet. Please check back soon.</p>' + FILTER_SCRIPT +
     '</div></article></main>';
 
   const a = tpl.indexOf(MAIN_START);
@@ -427,7 +410,6 @@ function checkMeta(m) {
   if (m.tags !== undefined) {
     const sent = Array.isArray(m.tags) ? m.tags : [];
     const clean = TAG_KEYS.filter((k) => sent.indexOf(k) >= 0);
-    if (!clean.length) throw new Fail(400, 'Please choose Coastline, Farmland or both.');
     out.tags = clean;
   }
   return out;
@@ -506,7 +488,7 @@ export default {
           if (!isNew && !exists) throw new Fail(404, 'That post no longer exists.');
 
           const entry = Object.assign({ slug: slug }, meta, { modified: new Date().toISOString() });
-          entry.tags = meta.tags || (current ? postTags(current) : ['coastline']);
+               entry.tags = meta.tags || (current ? postTags(current) : []);
           const posts = old.filter((p) => p.slug !== slug).concat(entry);
           const before = exists ? neighbours(old, slug) : { prev: null, next: null };
           const after = neighbours(posts, slug);

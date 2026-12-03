@@ -148,7 +148,7 @@
 
   let listPosts = [];
   let listFilter = 'all';
-  const TAG_LABEL = { coastline: 'Coastline', farmland: 'Farmland' };
+  const TAG_LABEL = { sailboat: 'Sailboat', sup: 'SUP', kayak: 'Kayak', windsurf: 'Windsurf' };
 
   function showListFilter() {
     document.querySelectorAll('#list-filter button').forEach((b) => {
@@ -176,7 +176,7 @@
       return;
     }
     const shown = listPosts.filter((r) =>
-      listFilter === 'all' || (r.tags && r.tags.length ? r.tags : ['coastline']).indexOf(listFilter) >= 0);
+      listFilter === 'all' || (r.tags || []).indexOf(listFilter) >= 0);
     if (!shown.length) {
       box.textContent = 'No posts in this section yet.';
       return;
@@ -199,7 +199,7 @@
         const m = document.createElement('div');
         m.className = 'm';
         m.textContent = niceDate(r.date) + ' · ' +
-          (r.tags && r.tags.length ? r.tags : ['coastline']).map((k) => TAG_LABEL[k]).join(' + ') + ' ';
+          ((r.tags || []).map((k) => TAG_LABEL[k]).filter(Boolean).join(' + ') || 'No section') + ' ';
         if (r.draft) {
           const b = document.createElement('span');
           b.className = 'badge';
@@ -258,9 +258,9 @@
     $('summary-count').textContent = n + ' characters (aim for 100 to 160)';
   }
 
-  /* ---------- tags: Coastline and Farmland ---------- */
+  /* ---------- tags: Sailboat, SUP, Kayak and Windsurf ---------- */
 
-  let tags = ['coastline'];
+  let tags = [];
 
   function showTags() {
     document.querySelectorAll('#tag-buttons button').forEach((b) => {
@@ -272,8 +272,8 @@
   }
 
   function setTags(list) {
-    const clean = ['coastline', 'farmland'].filter((k) => (list || []).indexOf(k) >= 0);
-    tags = clean.length ? clean : ['coastline'];
+    const clean = Object.keys(TAG_LABEL).filter((k) => (list || []).indexOf(k) >= 0);
+    tags = clean;
     showTags();
   }
 
@@ -502,7 +502,6 @@
     if (f.summary.length < 20 || f.summary.length > 300) {
       return toast('The short description needs 20 to 300 characters (now ' + f.summary.length + ').', true);
     }
-    if (!tags.length) return toast('Please choose Coastline, Farmland or both.', true);
     if (post.cover && !f.coverAlt) return toast('Please describe the cover photo in a few words.', true);
     if (!f.body || !f.body.replace(/<[^>]*>/g, '').trim() && f.body.indexOf('<img') < 0) return toast('The post is empty.', true);
     if (/src\s*=\s*["']data:/i.test(f.body)) return toast('A photo has not finished uploading. Please wait a moment and try again.', true);
