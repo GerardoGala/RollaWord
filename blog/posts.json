@@ -29,20 +29,6 @@
    ]
   },
   {
-   "slug": "2026-11-20-longboarding-at-the-beach",
-   "title": "Longboarding at the beach",
-   "author": "Lucas Timothy",
-   "summary": "Longboarding is a good alternative when you can't go sailing because the tide is too low.",
-   "date": "2026-10-04",
-   "image": "/blog/images/1795159352602-1000016089.jpg",
-   "imageAlt": "Longboarding",
-   "draft": false,
-   "tags": [
-    "coastline"
-   ],
-   "modified": "2026-11-21T03:49:38.903Z"
-  },
-  {
    "slug": "2026-11-29-temporary-boat-storage-area",
    "title": "Temporary Boat Storage Area",
    "author": "Lucas Timothy",
@@ -237,6 +223,23 @@
     "sup"
    ],
    "modified": "2026-12-03T06:07:13.113Z"
+  },
+  {
+   "slug": "2026-11-20-longboarding-at-the-beach",
+   "title": "Longboarding at the beach",
+   "author": "Lucas Timothy",
+   "summary": "Longboarding is a good alternative when you can't go sailing because the tide is too low.",
+   "date": "2026-10-04",
+   "image": "/blog/images/1795159352602-1000016089.jpg",
+   "imageAlt": "Longboarding",
+   "draft": false,
+   "tags": [
+    "sailboat",
+    "sup",
+    "kayak",
+    "windsurf"
+   ],
+   "modified": "2026-12-03T06:07:42.337Z"
   }
  ]
 }
