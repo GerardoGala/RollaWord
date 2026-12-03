@@ -1,4 +1,4 @@
-/* San Juan Coastline blog - plain browser JavaScript, no build step.
+/* Virgin Beach Sailing Academy blog - plain browser JavaScript, no build step.
    Edit the BLOG settings below ONCE (your GitHub repo name). */
 (function () {
   'use strict';
@@ -6,7 +6,7 @@
   const BLOG = {
     repo: 'GerardoGala/RollaWord',   // <-- EDIT: same value as in config.yml
     branch: 'main',                        // <-- EDIT if not "main"
-    siteName: 'San Juan Coastline',
+    siteName: 'Virgin Beach Sailing Academy',
     siteUrl: 'https://rollaword.com',
     homeUrl: '/',                          // page whose header, footer and CSS we reuse
     postsApiPath: 'blog/posts',

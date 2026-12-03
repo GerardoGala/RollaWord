@@ -1,5 +1,5 @@
 /*
-  comments.js: reader comments for the San Juan Coastline blog.
+  comments.js: reader comments for the Virgin Beach Sailing Academy blog.
   Put in /blog/. Needs <div id="comments"></div> on the page, then
   <link rel="stylesheet" href="/blog/comments.css"> and <script src="/blog/comments.js" defer></script>.
 
