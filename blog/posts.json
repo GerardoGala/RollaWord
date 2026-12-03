@@ -183,20 +183,6 @@
    "modified": "2026-11-29T01:36:32.345Z"
   },
   {
-   "slug": "2026-11-20-police-encounter-with-npa",
-   "title": "Police Encounter with NPA",
-   "author": "Lucas Timothy",
-   "summary": "Deadly police encounter with NPA in San Juan, Batangas leaves two dead.",
-   "date": "2026-11-20",
-   "image": "",
-   "imageAlt": "",
-   "draft": false,
-   "tags": [
-    "coastline"
-   ],
-   "modified": "2026-12-03T01:05:32.713Z"
-  },
-  {
    "slug": "2026-11-26-paddling-after-sark",
    "title": "Paddling After Dark",
    "author": "Lucas Timothy",
@@ -223,6 +209,23 @@
     "kayak"
    ],
    "modified": "2026-12-03T06:01:48.250Z"
+  },
+  {
+   "slug": "2026-11-20-police-encounter-with-npa",
+   "title": "Police Encounter with NPA",
+   "author": "Lucas Timothy",
+   "summary": "Deadly police encounter with NPA in San Juan, Batangas leaves two dead.",
+   "date": "2026-11-20",
+   "image": "",
+   "imageAlt": "",
+   "draft": false,
+   "tags": [
+    "sailboat",
+    "sup",
+    "kayak",
+    "windsurf"
+   ],
+   "modified": "2026-12-03T06:02:20.395Z"
   }
  ]
 }
